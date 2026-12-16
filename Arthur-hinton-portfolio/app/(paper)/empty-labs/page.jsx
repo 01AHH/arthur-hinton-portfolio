@@ -64,7 +64,7 @@ const why = [
     body: "An existing business arrives with customers, revenue and a demand signal. You skip the expensive part where you find out nobody wanted it, and go straight to the part you can actually be good at.",
   },
   {
-    title: "Service is the cheapest lever available",
+    title: "Service is a protection from AI",
     body: "Small businesses are usually run as commodities because that's how they were bought. Rebuilding one around the service — how it's delivered, what it feels like, what it's worth — moves margin without moving the cost base much at all.",
   },
   {
