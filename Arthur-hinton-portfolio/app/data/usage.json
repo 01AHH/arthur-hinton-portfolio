@@ -1,0 +1,1257 @@
+{
+  "sources": [
+    "Claude Code",
+    "Claude desktop",
+    "Codex"
+  ],
+  "timeZone": "Australia/Melbourne",
+  "updated": "2026-12-16T00:34:43.335Z",
+  "days": {
+    "2026-06-01": {
+      "claudeHistory": {
+        "tokens": 18095282
+      }
+    },
+    "2026-06-02": {
+      "claude": {
+        "input": 5882,
+        "output": 27047,
+        "cacheWrite": 786188,
+        "cacheRead": 2853537,
+        "replies": 70
+      },
+      "claudeHistory": {
+        "tokens": 6989594
+      }
+    },
+    "2026-06-03": {
+      "claude": {
+        "input": 2034,
+        "output": 35262,
+        "cacheWrite": 344867,
+        "cacheRead": 7715306,
+        "replies": 113
+      },
+      "claudeHistory": {
+        "tokens": 29433957
+      }
+    },
+    "2026-06-04": {
+      "claudeHistory": {
+        "tokens": 70051263
+      }
+    },
+    "2026-06-05": {
+      "claude": {
+        "input": 129,
+        "output": 35941,
+        "cacheWrite": 430296,
+        "cacheRead": 6395825,
+        "replies": 80
+      },
+      "claudeHistory": {
+        "tokens": 37666145
+      }
+    },
+    "2026-06-08": {
+      "claudeHistory": {
+        "tokens": 9086472
+      }
+    },
+    "2026-06-09": {
+      "claude": {
+        "input": 283,
+        "output": 115856,
+        "cacheWrite": 767724,
+        "cacheRead": 15562668,
+        "replies": 165
+      },
+      "claudeHistory": {
+        "tokens": 17629309
+      }
+    },
+    "2026-06-10": {
+      "claude": {
+        "input": 97218,
+        "output": 265645,
+        "cacheWrite": 1700069,
+        "cacheRead": 20535701,
+        "replies": 249
+      },
+      "claudeHistory": {
+        "tokens": 24851889
+      }
+    },
+    "2026-06-11": {
+      "claude": {
+        "input": 127636,
+        "output": 242011,
+        "cacheWrite": 2318837,
+        "cacheRead": 17622557,
+        "replies": 206
+      },
+      "claudeHistory": {
+        "tokens": 112843110
+      }
+    },
+    "2026-06-12": {
+      "claude": {
+        "input": 134562,
+        "output": 270563,
+        "cacheWrite": 2115818,
+        "cacheRead": 29122337,
+        "replies": 297
+      },
+      "claudeHistory": {
+        "tokens": 36811861
+      }
+    },
+    "2026-06-14": {
+      "claudeHistory": {
+        "tokens": 34093686
+      }
+    },
+    "2026-06-15": {
+      "claude": {
+        "input": 105654,
+        "output": 196368,
+        "cacheWrite": 1293171,
+        "cacheRead": 15124443,
+        "replies": 158
+      },
+      "claudeHistory": {
+        "tokens": 80923965
+      }
+    },
+    "2026-06-16": {
+      "claude": {
+        "input": 120384,
+        "output": 332311,
+        "cacheWrite": 1348494,
+        "cacheRead": 22553916,
+        "replies": 281
+      },
+      "claudeHistory": {
+        "tokens": 15843080
+      }
+    },
+    "2026-06-17": {
+      "claude": {
+        "input": 264248,
+        "output": 288070,
+        "cacheWrite": 2388882,
+        "cacheRead": 46318596,
+        "replies": 506
+      },
+      "claudeHistory": {
+        "tokens": 88379532
+      }
+    },
+    "2026-06-18": {
+      "claude": {
+        "input": 13968,
+        "output": 34647,
+        "cacheWrite": 192184,
+        "cacheRead": 4123139,
+        "replies": 34
+      },
+      "claudeHistory": {
+        "tokens": 95679774
+      }
+    },
+    "2026-06-19": {
+      "claude": {
+        "input": 21868,
+        "output": 41122,
+        "cacheWrite": 220172,
+        "cacheRead": 2996368,
+        "replies": 28
+      },
+      "claudeHistory": {
+        "tokens": 59955183
+      }
+    },
+    "2026-06-23": {
+      "claude": {
+        "input": 39164,
+        "output": 63235,
+        "cacheWrite": 706529,
+        "cacheRead": 7506801,
+        "replies": 63
+      },
+      "claudeHistory": {
+        "tokens": 14678147
+      }
+    },
+    "2026-06-24": {
+      "claude": {
+        "input": 47137,
+        "output": 97690,
+        "cacheWrite": 677281,
+        "cacheRead": 7426652,
+        "replies": 74
+      },
+      "claudeHistory": {
+        "tokens": 8465175
+      }
+    },
+    "2026-06-25": {
+      "claude": {
+        "input": 15673,
+        "output": 40005,
+        "cacheWrite": 132480,
+        "cacheRead": 1824688,
+        "replies": 19
+      }
+    },
+    "2026-06-26": {
+      "claude": {
+        "input": 10142,
+        "output": 12615,
+        "cacheWrite": 79160,
+        "cacheRead": 712263,
+        "replies": 12
+      }
+    },
+    "2026-06-27": {
+      "claudeHistory": {
+        "tokens": 18949566
+      }
+    },
+    "2026-06-28": {
+      "claudeHistory": {
+        "tokens": 34016024
+      }
+    },
+    "2026-07-01": {
+      "claudeHistory": {
+        "tokens": 1863892
+      }
+    },
+    "2026-07-02": {
+      "claude": {
+        "input": 245848,
+        "output": 218647,
+        "cacheWrite": 2095464,
+        "cacheRead": 34136931,
+        "replies": 348
+      },
+      "claudeHistory": {
+        "tokens": 197727845
+      }
+    },
+    "2026-07-03": {
+      "claude": {
+        "input": 197078,
+        "output": 44695,
+        "cacheWrite": 1227964,
+        "cacheRead": 8197148,
+        "replies": 133
+      },
+      "claudeHistory": {
+        "tokens": 120764650
+      }
+    },
+    "2026-07-04": {
+      "claude": {
+        "input": 16700,
+        "output": 55358,
+        "cacheWrite": 272796,
+        "cacheRead": 4841658,
+        "replies": 64
+      },
+      "codex": {
+        "tokens": 504956,
+        "threads": 1
+      },
+      "claudeHistory": {
+        "tokens": 65003223
+      }
+    },
+    "2026-07-06": {
+      "claude": {
+        "input": 98334,
+        "output": 51012,
+        "cacheWrite": 859526,
+        "cacheRead": 12900144,
+        "replies": 140
+      },
+      "claudeHistory": {
+        "tokens": 79914357
+      }
+    },
+    "2026-07-07": {
+      "claude": {
+        "input": 75872,
+        "output": 48580,
+        "cacheWrite": 564268,
+        "cacheRead": 9515882,
+        "replies": 112
+      },
+      "claudeHistory": {
+        "tokens": 121308285
+      }
+    },
+    "2026-07-08": {
+      "claude": {
+        "input": 29694,
+        "output": 47655,
+        "cacheWrite": 506546,
+        "cacheRead": 4061270,
+        "replies": 42
+      },
+      "claudeHistory": {
+        "tokens": 51800657
+      }
+    },
+    "2026-07-09": {
+      "claude": {
+        "input": 105106,
+        "output": 101766,
+        "cacheWrite": 943542,
+        "cacheRead": 10007000,
+        "replies": 125
+      },
+      "claudeHistory": {
+        "tokens": 45743009
+      }
+    },
+    "2026-07-10": {
+      "claude": {
+        "input": 110996,
+        "output": 132021,
+        "cacheWrite": 1389784,
+        "cacheRead": 15766136,
+        "replies": 164
+      },
+      "claudeHistory": {
+        "tokens": 16619701
+      }
+    },
+    "2026-07-13": {
+      "claude": {
+        "input": 163362,
+        "output": 67569,
+        "cacheWrite": 1720760,
+        "cacheRead": 18743538,
+        "replies": 200
+      },
+      "claudeHistory": {
+        "tokens": 70051263
+      }
+    },
+    "2026-07-14": {
+      "claude": {
+        "input": 254366,
+        "output": 260429,
+        "cacheWrite": 3128364,
+        "cacheRead": 52298770,
+        "replies": 425
+      },
+      "claudeHistory": {
+        "tokens": 99096909
+      }
+    },
+    "2026-07-15": {
+      "claude": {
+        "input": 55530,
+        "output": 12317,
+        "cacheWrite": 555354,
+        "cacheRead": 2154376,
+        "replies": 36
+      },
+      "claudeHistory": {
+        "tokens": 1009608
+      }
+    },
+    "2026-07-16": {
+      "claude": {
+        "input": 112524,
+        "output": 64042,
+        "cacheWrite": 811958,
+        "cacheRead": 12694174,
+        "replies": 125
+      }
+    },
+    "2026-07-17": {
+      "claude": {
+        "input": 53532,
+        "output": 18,
+        "cacheWrite": 0,
+        "cacheRead": 167346,
+        "replies": 6
+      }
+    },
+    "2026-07-20": {
+      "claude": {
+        "input": 6562,
+        "output": 30805,
+        "cacheWrite": 339228,
+        "cacheRead": 4520784,
+        "replies": 41
+      }
+    },
+    "2026-07-21": {
+      "claude": {
+        "input": 27924,
+        "output": 20455,
+        "cacheWrite": 249130,
+        "cacheRead": 2438610,
+        "replies": 24
+      },
+      "claudeHistory": {
+        "tokens": 20192160
+      }
+    },
+    "2026-07-22": {
+      "claude": {
+        "input": 4584,
+        "output": 264539,
+        "cacheWrite": 4554401,
+        "cacheRead": 64017151,
+        "replies": 703
+      },
+      "codex": {
+        "tokens": 425391,
+        "threads": 1
+      }
+    },
+    "2026-07-23": {
+      "claude": {
+        "input": 101584,
+        "output": 137211,
+        "cacheWrite": 2610812,
+        "cacheRead": 19219144,
+        "replies": 168
+      }
+    },
+    "2026-07-24": {
+      "claude": {
+        "input": 55098,
+        "output": 304156,
+        "cacheWrite": 3836829,
+        "cacheRead": 65683215,
+        "replies": 629
+      }
+    },
+    "2026-07-27": {
+      "claude": {
+        "input": 8292,
+        "output": 68469,
+        "cacheWrite": 1235402,
+        "cacheRead": 16190888,
+        "replies": 201
+      }
+    },
+    "2026-07-28": {
+      "claude": {
+        "input": 125915,
+        "output": 219394,
+        "cacheWrite": 3576514,
+        "cacheRead": 45681522,
+        "replies": 578
+      }
+    },
+    "2026-07-29": {
+      "claude": {
+        "input": 4,
+        "output": 182,
+        "cacheWrite": 63306,
+        "cacheRead": 41184,
+        "replies": 2
+      }
+    },
+    "2026-08-05": {
+      "claude": {
+        "input": 31162,
+        "output": 64386,
+        "cacheWrite": 1973004,
+        "cacheRead": 10483788,
+        "replies": 158
+      }
+    },
+    "2026-08-06": {
+      "claude": {
+        "input": 5418,
+        "output": 28587,
+        "cacheWrite": 278696,
+        "cacheRead": 7996024,
+        "replies": 62
+      }
+    },
+    "2026-08-07": {
+      "claude": {
+        "input": 41832,
+        "output": 65403,
+        "cacheWrite": 909326,
+        "cacheRead": 11755270,
+        "replies": 119
+      }
+    },
+    "2026-08-10": {
+      "claude": {
+        "input": 140,
+        "output": 32873,
+        "cacheWrite": 373130,
+        "cacheRead": 7802002,
+        "replies": 70
+      }
+    },
+    "2026-08-11": {
+      "claude": {
+        "input": 2512,
+        "output": 23328,
+        "cacheWrite": 247178,
+        "cacheRead": 6504978,
+        "replies": 55
+      }
+    },
+    "2026-08-12": {
+      "claude": {
+        "input": 11696,
+        "output": 37293,
+        "cacheWrite": 338102,
+        "cacheRead": 12921396,
+        "replies": 85
+      }
+    },
+    "2026-08-13": {
+      "claude": {
+        "input": 23150,
+        "output": 31714,
+        "cacheWrite": 292488,
+        "cacheRead": 5217274,
+        "replies": 44
+      }
+    },
+    "2026-08-14": {
+      "claude": {
+        "input": 398,
+        "output": 53187,
+        "cacheWrite": 1387234,
+        "cacheRead": 15064710,
+        "replies": 199
+      }
+    },
+    "2026-08-17": {
+      "claude": {
+        "input": 30770,
+        "output": 38420,
+        "cacheWrite": 409474,
+        "cacheRead": 11925970,
+        "replies": 94
+      }
+    },
+    "2026-08-18": {
+      "claude": {
+        "input": 21268,
+        "output": 7515,
+        "cacheWrite": 562198,
+        "cacheRead": 1709582,
+        "replies": 21
+      }
+    },
+    "2026-08-19": {
+      "claude": {
+        "input": 21304,
+        "output": 34640,
+        "cacheWrite": 323132,
+        "cacheRead": 5272296,
+        "replies": 44
+      }
+    },
+    "2026-08-20": {
+      "claude": {
+        "input": 104,
+        "output": 30002,
+        "cacheWrite": 318208,
+        "cacheRead": 7254670,
+        "replies": 52
+      }
+    },
+    "2026-08-21": {
+      "claude": {
+        "input": 308,
+        "output": 55323,
+        "cacheWrite": 1167998,
+        "cacheRead": 12497755,
+        "replies": 154
+      }
+    },
+    "2026-08-24": {
+      "claude": {
+        "input": 176,
+        "output": 33911,
+        "cacheWrite": 411914,
+        "cacheRead": 11128218,
+        "replies": 88
+      }
+    },
+    "2026-08-25": {
+      "claude": {
+        "input": 160,
+        "output": 31990,
+        "cacheWrite": 309888,
+        "cacheRead": 11032132,
+        "replies": 80
+      }
+    },
+    "2026-08-26": {
+      "claude": {
+        "input": 120,
+        "output": 25168,
+        "cacheWrite": 266130,
+        "cacheRead": 7186336,
+        "replies": 60
+      }
+    },
+    "2026-08-27": {
+      "claude": {
+        "input": 68,
+        "output": 13559,
+        "cacheWrite": 232016,
+        "cacheRead": 3801656,
+        "replies": 34
+      }
+    },
+    "2026-08-28": {
+      "claude": {
+        "input": 180,
+        "output": 44853,
+        "cacheWrite": 886216,
+        "cacheRead": 15670616,
+        "replies": 90
+      }
+    },
+    "2026-08-31": {
+      "claude": {
+        "input": 144,
+        "output": 27904,
+        "cacheWrite": 386616,
+        "cacheRead": 8742612,
+        "replies": 72
+      },
+      "codex": {
+        "tokens": 14035190,
+        "threads": 1
+      }
+    },
+    "2026-09-01": {
+      "claude": {
+        "input": 92,
+        "output": 18401,
+        "cacheWrite": 237712,
+        "cacheRead": 5231352,
+        "replies": 46
+      },
+      "codex": {
+        "tokens": 207913,
+        "threads": 2
+      }
+    },
+    "2026-09-02": {
+      "claude": {
+        "input": 56,
+        "output": 16479,
+        "cacheWrite": 247672,
+        "cacheRead": 3157164,
+        "replies": 28
+      },
+      "codex": {
+        "tokens": 5761476,
+        "threads": 5
+      }
+    },
+    "2026-09-03": {
+      "claude": {
+        "input": 36,
+        "output": 16122,
+        "cacheWrite": 241182,
+        "cacheRead": 1846096,
+        "replies": 20
+      },
+      "codex": {
+        "tokens": 11072076,
+        "threads": 7
+      }
+    },
+    "2026-09-04": {
+      "claude": {
+        "input": 436,
+        "output": 103305,
+        "cacheWrite": 2156688,
+        "cacheRead": 23487889,
+        "replies": 219
+      },
+      "codex": {
+        "tokens": 71051,
+        "threads": 1
+      }
+    },
+    "2026-09-07": {
+      "claude": {
+        "input": 132,
+        "output": 28800,
+        "cacheWrite": 293514,
+        "cacheRead": 9432774,
+        "replies": 66
+      }
+    },
+    "2026-09-08": {
+      "claude": {
+        "input": 156,
+        "output": 41675,
+        "cacheWrite": 665692,
+        "cacheRead": 11708448,
+        "replies": 78
+      },
+      "codex": {
+        "tokens": 53929940,
+        "threads": 27
+      }
+    },
+    "2026-09-09": {
+      "claude": {
+        "input": 148,
+        "output": 35615,
+        "cacheWrite": 330146,
+        "cacheRead": 11652420,
+        "replies": 74
+      },
+      "codex": {
+        "tokens": 17930173,
+        "threads": 6
+      }
+    },
+    "2026-09-10": {
+      "claude": {
+        "input": 116,
+        "output": 30742,
+        "cacheWrite": 357128,
+        "cacheRead": 9637624,
+        "replies": 58
+      },
+      "codex": {
+        "tokens": 82642061,
+        "threads": 6
+      }
+    },
+    "2026-09-11": {
+      "claude": {
+        "input": 330,
+        "output": 52521,
+        "cacheWrite": 1391896,
+        "cacheRead": 12586007,
+        "replies": 165
+      },
+      "codex": {
+        "tokens": 121957568,
+        "threads": 11
+      }
+    },
+    "2026-09-14": {
+      "claude": {
+        "input": 172,
+        "output": 32358,
+        "cacheWrite": 301594,
+        "cacheRead": 12666352,
+        "replies": 86
+      },
+      "codex": {
+        "tokens": 17015481,
+        "threads": 11
+      },
+      "claudeHistory": {
+        "tokens": 43102496
+      }
+    },
+    "2026-09-15": {
+      "claude": {
+        "input": 160,
+        "output": 33762,
+        "cacheWrite": 316456,
+        "cacheRead": 11775890,
+        "replies": 80
+      },
+      "codex": {
+        "tokens": 10023451,
+        "threads": 4
+      },
+      "claudeHistory": {
+        "tokens": 57004021
+      }
+    },
+    "2026-09-16": {
+      "claude": {
+        "input": 46,
+        "output": 3600,
+        "cacheWrite": 233582,
+        "cacheRead": 2427908,
+        "replies": 23
+      },
+      "claudeHistory": {
+        "tokens": 45975995
+      }
+    },
+    "2026-09-17": {
+      "codex": {
+        "tokens": 38521208,
+        "threads": 9
+      },
+      "claudeHistory": {
+        "tokens": 80768641
+      }
+    },
+    "2026-09-18": {
+      "codex": {
+        "tokens": 2527939,
+        "threads": 4
+      },
+      "claudeHistory": {
+        "tokens": 76963195
+      }
+    },
+    "2026-09-20": {
+      "claudeHistory": {
+        "tokens": 15144120
+      }
+    },
+    "2026-09-21": {
+      "codex": {
+        "tokens": 6707275,
+        "threads": 5
+      },
+      "claudeHistory": {
+        "tokens": 18483593
+      }
+    },
+    "2026-09-22": {
+      "codex": {
+        "tokens": 17209886,
+        "threads": 10
+      },
+      "claudeHistory": {
+        "tokens": 27337078
+      }
+    },
+    "2026-09-23": {
+      "codex": {
+        "tokens": 3351529,
+        "threads": 5
+      },
+      "claudeHistory": {
+        "tokens": 51257022
+      }
+    },
+    "2026-09-24": {
+      "claudeHistory": {
+        "tokens": 7455567
+      }
+    },
+    "2026-09-25": {
+      "codex": {
+        "tokens": 107436,
+        "threads": 1
+      }
+    },
+    "2026-09-27": {
+      "claudeHistory": {
+        "tokens": 155324
+      }
+    },
+    "2026-09-28": {
+      "codex": {
+        "tokens": 2897829,
+        "threads": 7
+      },
+      "claudeHistory": {
+        "tokens": 42170550
+      }
+    },
+    "2026-09-29": {
+      "codex": {
+        "tokens": 83001,
+        "threads": 3
+      },
+      "claudeHistory": {
+        "tokens": 931946
+      }
+    },
+    "2026-09-30": {
+      "codex": {
+        "tokens": 709888,
+        "threads": 4
+      },
+      "claudeHistory": {
+        "tokens": 167594929
+      }
+    },
+    "2026-10-01": {
+      "codex": {
+        "tokens": 43668632,
+        "threads": 10
+      },
+      "claudeHistory": {
+        "tokens": 23919944
+      }
+    },
+    "2026-10-02": {
+      "codex": {
+        "tokens": 14860519,
+        "threads": 4
+      },
+      "claudeHistory": {
+        "tokens": 8698161
+      }
+    },
+    "2026-10-04": {
+      "claudeHistory": {
+        "tokens": 2795838
+      }
+    },
+    "2026-10-05": {
+      "codex": {
+        "tokens": 61774,
+        "threads": 1
+      },
+      "claudeHistory": {
+        "tokens": 18172944
+      }
+    },
+    "2026-10-06": {
+      "codex": {
+        "tokens": 12616660,
+        "threads": 6
+      }
+    },
+    "2026-10-07": {
+      "codex": {
+        "tokens": 55235866,
+        "threads": 18
+      },
+      "claudeHistory": {
+        "tokens": 102436382
+      }
+    },
+    "2026-10-08": {
+      "codex": {
+        "tokens": 10536667,
+        "threads": 4
+      },
+      "claudeHistory": {
+        "tokens": 139714216
+      }
+    },
+    "2026-10-09": {
+      "codex": {
+        "tokens": 20402862,
+        "threads": 6
+      },
+      "claudeHistory": {
+        "tokens": 100494828
+      }
+    },
+    "2026-10-10": {
+      "claudeHistory": {
+        "tokens": 156178593
+      }
+    },
+    "2026-10-12": {
+      "claudeHistory": {
+        "tokens": 25317862
+      }
+    },
+    "2026-10-13": {
+      "claudeHistory": {
+        "tokens": 103834300
+      }
+    },
+    "2026-10-14": {
+      "claudeHistory": {
+        "tokens": 154703012
+      }
+    },
+    "2026-10-15": {
+      "claudeHistory": {
+        "tokens": 256906407
+      }
+    },
+    "2026-10-16": {
+      "codex": {
+        "tokens": 32074635,
+        "threads": 15
+      },
+      "claudeHistory": {
+        "tokens": 135675784
+      }
+    },
+    "2026-10-18": {
+      "codex": {
+        "tokens": 223283,
+        "threads": 1
+      },
+      "claudeHistory": {
+        "tokens": 65935169
+      }
+    },
+    "2026-10-19": {
+      "claudeHistory": {
+        "tokens": 15299444
+      }
+    },
+    "2026-10-26": {
+      "codex": {
+        "tokens": 31983738,
+        "threads": 5
+      }
+    },
+    "2026-10-27": {
+      "codex": {
+        "tokens": 3676356,
+        "threads": 2
+      }
+    },
+    "2026-10-29": {
+      "codex": {
+        "tokens": 35001,
+        "threads": 1
+      }
+    },
+    "2026-10-30": {
+      "codex": {
+        "tokens": 104784,
+        "threads": 1
+      }
+    },
+    "2026-11-02": {
+      "codex": {
+        "tokens": 14965414,
+        "threads": 2
+      }
+    },
+    "2026-11-05": {
+      "codex": {
+        "tokens": 2285732,
+        "threads": 3
+      }
+    },
+    "2026-11-06": {
+      "codex": {
+        "tokens": 4070345,
+        "threads": 3
+      }
+    },
+    "2026-11-09": {
+      "codex": {
+        "tokens": 6046486,
+        "threads": 2
+      }
+    },
+    "2026-11-10": {
+      "codex": {
+        "tokens": 23363604,
+        "threads": 6
+      }
+    },
+    "2026-11-11": {
+      "codex": {
+        "tokens": 1791593,
+        "threads": 6
+      }
+    },
+    "2026-11-12": {
+      "codex": {
+        "tokens": 4019980,
+        "threads": 4
+      }
+    },
+    "2026-11-16": {
+      "claude": {
+        "input": 64,
+        "output": 11556,
+        "cacheWrite": 234823,
+        "cacheRead": 3112879,
+        "replies": 27
+      }
+    },
+    "2026-11-17": {
+      "claude": {
+        "input": 294,
+        "output": 72455,
+        "cacheWrite": 697959,
+        "cacheRead": 19785282,
+        "replies": 119
+      }
+    },
+    "2026-11-18": {
+      "claude": {
+        "input": 220,
+        "output": 69195,
+        "cacheWrite": 597149,
+        "cacheRead": 17315607,
+        "replies": 102
+      }
+    },
+    "2026-11-19": {
+      "claude": {
+        "input": 58,
+        "output": 39367,
+        "cacheWrite": 290385,
+        "cacheRead": 3821770,
+        "replies": 26
+      }
+    },
+    "2026-11-23": {
+      "claude": {
+        "input": 358,
+        "output": 140066,
+        "cacheWrite": 577272,
+        "cacheRead": 40200140,
+        "replies": 157
+      }
+    },
+    "2026-11-24": {
+      "claude": {
+        "input": 608,
+        "output": 296455,
+        "cacheWrite": 1146297,
+        "cacheRead": 48699481,
+        "replies": 269
+      }
+    },
+    "2026-11-25": {
+      "claude": {
+        "input": 222,
+        "output": 55811,
+        "cacheWrite": 826542,
+        "cacheRead": 17010122,
+        "replies": 87
+      }
+    },
+    "2026-11-26": {
+      "claude": {
+        "input": 20,
+        "output": 5606,
+        "cacheWrite": 237125,
+        "cacheRead": 1355688,
+        "replies": 9
+      }
+    },
+    "2026-11-30": {
+      "claude": {
+        "input": 42,
+        "output": 9293,
+        "cacheWrite": 369371,
+        "cacheRead": 2419784,
+        "replies": 19
+      }
+    },
+    "2026-12-02": {
+      "claude": {
+        "input": 654,
+        "output": 159650,
+        "cacheWrite": 573338,
+        "cacheRead": 60346201,
+        "replies": 271
+      }
+    },
+    "2026-12-04": {
+      "claude": {
+        "input": 276,
+        "output": 175001,
+        "cacheWrite": 1053465,
+        "cacheRead": 26129923,
+        "replies": 121
+      },
+      "codex": {
+        "tokens": 25816989,
+        "threads": 1
+      }
+    },
+    "2026-12-06": {
+      "claude": {
+        "input": 418,
+        "output": 259054,
+        "cacheWrite": 1007987,
+        "cacheRead": 45030710,
+        "replies": 192
+      }
+    },
+    "2026-12-07": {
+      "claude": {
+        "input": 608,
+        "output": 266407,
+        "cacheWrite": 1140945,
+        "cacheRead": 53949136,
+        "replies": 275
+      }
+    },
+    "2026-12-08": {
+      "claude": {
+        "input": 100,
+        "output": 22589,
+        "cacheWrite": 617942,
+        "cacheRead": 5316136,
+        "replies": 48
+      }
+    },
+    "2026-12-09": {
+      "claude": {
+        "input": 598,
+        "output": 248709,
+        "cacheWrite": 1567474,
+        "cacheRead": 47685666,
+        "replies": 275
+      },
+      "codex": {
+        "tokens": 491729,
+        "threads": 1
+      }
+    },
+    "2026-12-10": {
+      "claude": {
+        "input": 780,
+        "output": 346385,
+        "cacheWrite": 2033277,
+        "cacheRead": 94229197,
+        "replies": 363
+      }
+    },
+    "2026-12-11": {
+      "claude": {
+        "input": 32,
+        "output": 93230,
+        "cacheWrite": 170111,
+        "cacheRead": 2030710,
+        "replies": 16
+      }
+    },
+    "2026-12-14": {
+      "claude": {
+        "input": 152,
+        "output": 53338,
+        "cacheWrite": 624321,
+        "cacheRead": 16433997,
+        "replies": 67
+      }
+    },
+    "2026-12-15": {
+      "claude": {
+        "input": 496,
+        "output": 177084,
+        "cacheWrite": 1889707,
+        "cacheRead": 41121963,
+        "replies": 217
+      }
+    },
+    "2026-12-16": {
+      "claude": {
+        "input": 738,
+        "output": 319442,
+        "cacheWrite": 1358107,
+        "cacheRead": 70269025,
+        "replies": 320
+      }
+    }
+  }
+}
