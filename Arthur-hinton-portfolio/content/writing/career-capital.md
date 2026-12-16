@@ -39,6 +39,8 @@ In the past 25 years the workforce has flipped from being predominantly manual l
 
 This shift creates plenty of challenges for businesses (which I’ll cover another day), but it also means employees are pushed into less repetitive, cognitively demanding roles. Their *mental bandwidth is effectively “on rent” all day*. There’s no downtime to let the mind wander, so they have fewer chances to step back, reflect and invest in their own development, unlike in the past, when a boring manual task left brain space for personal thinking.
 
+![Chart: the global shift from manual to intellectual labour, 1991 to 2023](/writing/career-capital/1.png "Source: Trading Economics, World Bank data")
+
 The coming AI wave is set to have an even larger impact on the workforce. Those at the start of their careers, or only a few years in, are almost certainly going to be affected by the AI revolution. While I don’t believe we will all lose our jobs, it is highly probable we will see a significant impact ([approximately 14% of all workers](https://explodingtopics.com/blog/ai-replacing-jobs)) in the interim, as people transition from basic intellectual jobs (*think basic customer service, data management and finance or accounting, to name a few*) to more creative, thought-provoking roles.
 
 The shift from manual to intellectual labour, coupled with the AI revolution, is going to cause dynamic shifts in the workforce, and inevitably a large amount of turbulence for career stability.

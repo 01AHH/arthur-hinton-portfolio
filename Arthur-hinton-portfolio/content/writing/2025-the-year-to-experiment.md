@@ -6,6 +6,8 @@ description: My 2025 in three chapters. Exploring and backing myself, going all 
 
 *A year of experimentation, recalibration, and learning how I actually work.*
 
+![Illustration: 2025, a year of experimentation](/writing/2025-the-year-to-experiment/1.jpg)
+
 It was a year of **testing assumptions** about focus, ambition, love, rest, success, and how I want to spend my energy and time.
 
 At different points this year, many of my beliefs were questioned and broken down:
@@ -27,6 +29,9 @@ By the end of the year, almost all of those beliefs had either softened or broke
 
 ## Chapter 1 (January – early May): Exploration, growth and self-trust
 
+![Arthur on a trip to Japan in February 2025](/writing/2025-the-year-to-experiment/2.jpg "On my Japan trip in February")
+![Arthur holding his newborn niece](/writing/2025-the-year-to-experiment/3.jpg "With my niece just after she was born (yes, I look like a child)")
+
 The first phase of the year was defined by **breadth and learning**.
 
 I was trying to move as quickly as possible and absorb as much as I could in a short period of time. At the time, I believed that intensity and speed were the fastest path to success: if I worked harder and learned faster than everyone else, everything else would follow.
@@ -38,6 +43,8 @@ During this time I was working across:
 - Early Slice Pay exposure
 
 This naturally led to me spending less time with those that mattered around me. This intensity came at a cost, but it also produced important learnings for the entire year.
+
+![Bar chart of monthly work hours in 2025, with January to May highlighted](/writing/2025-the-year-to-experiment/4.png)
 
 ### What I was focused on
 
@@ -69,6 +76,8 @@ This chapter laid the groundwork for everything that followed. It developed my c
 
 ## Chapter 2 (June – October): Focus, scale and misalignment
 
+![Bar chart of monthly work hours in 2025, with June to October highlighted](/writing/2025-the-year-to-experiment/5.png)
+
 Chapter 2 was an unintentional experiment, where I wound up all of my distractions from earlier in the year and focused solely on Slice Pay.
 
 Why? Because “focus creates success, and doing many things at once slows you down”.
@@ -76,6 +85,9 @@ Why? Because “focus creates success, and doing many things at once slows you d
 On paper this made sense: if I removed distractions, narrowed my scope and committed fully, progress would accelerate.
 
 In practice this was far from the truth.
+
+![Learning to make coffee in September](/writing/2025-the-year-to-experiment/6.jpg "Learning how to make good coffee in September")
+![Arthur with a camera in the English countryside in October](/writing/2025-the-year-to-experiment/7.jpg "In the UK in October, taking pictures in nature")
 
 ### What I committed to
 
@@ -129,6 +141,9 @@ These pieces shaped how I thought about work, leverage and alignment. They becam
 
 ## Chapter 3 (November – December): Integration, clarity and rebuilding the right model
 
+![Arthur on a video call at the last meeting before Christmas](/writing/2025-the-year-to-experiment/8.jpg "Final meeting before Christmas")
+![Arthur at Niccolo Run Club in November](/writing/2025-the-year-to-experiment/9.jpg "Niccolo Run Club in November with Hamish")
+
 The final phase of the year split cleanly between November and December.
 
 **November**, to put it lightly, was chaotic! It was one of the most mentally intense months I can remember: high stress, high noise and a low ability to switch off. It felt like everything was happening at once, and I was struggling to hold it all.
@@ -136,6 +151,8 @@ The final phase of the year split cleanly between November and December.
 **December**, in contrast, was the opposite. It felt calm, clear and genuinely positive, not because life suddenly became easier, but because my mindset shifted.
 
 > The shift: “Stress is inevitable.”
+
+![Bar chart of monthly work hours in 2025, split into three chapters](/writing/2025-the-year-to-experiment/10.png)
 
 ### The model that emerged
 
@@ -199,3 +216,5 @@ Some other key learnings I struggled to link to this piece:
 - Build the right team
 - Put the right people in the right positions
 - Spend time with those that matter most, as we all have limited time on this earth
+
+![Slack message comparing a photo of Arthur from the start of the year with one from the end](/writing/2025-the-year-to-experiment/11.jpg "In summary: I've aged too much this year…")

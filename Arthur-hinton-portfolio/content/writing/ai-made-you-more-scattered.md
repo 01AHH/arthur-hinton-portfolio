@@ -18,6 +18,8 @@ Excitement. Then three new projects. Then five. Then a creeping sense that nothi
 
 Starting a new project is a dopamine hit. It feels like progress. You spin up a repo, get Claude to scaffold something, see output appearing on screen, and your brain registers: **I'm building**. But you're not building. You're starting. And starting is the easiest, least valuable part of the work.
 
+![Illustration: the dopamine cycle of starting new AI projects](/writing/ai-made-you-more-scattered/1.jpg)
+
 Cal Newport calls this "busyness as proxy for productivity." When you don't have a clear measure of what meaningful output looks like, you default to doing lots of stuff in a visible manner. Five terminals running feels productive. One terminal and a quiet room doesn't. But the second one is where the actual work happens.
 
 The people who are always "working on something new" are usually the ones achieving the least. They're hooked on the feeling of beginning, not the discipline of finishing.
@@ -46,6 +48,8 @@ Newport's research on attention residue explains the mechanism here. When you sw
 The real question isn't whether AI lets you do more. It's whether doing more is actually helping you.
 
 One project, run deep, produces compounding returns. Five projects, run shallow, produce a pile of half-finished repos and a vague sense of exhaustion.
+
+![Diagram: five projects in parallel at 30% each versus one project run deep at 100%](/writing/ai-made-you-more-scattered/2.jpg)
 
 ## The meditation principle
 

@@ -2960,3 +2960,10 @@ body:has(.lvl) { background: #11100f; }
 .post-next a:hover { border-color: #ff6b1a; }
 .post-next a span { font-size: 11px; color: #8e8a84; }
 .post-next-r { grid-column: 2; text-align: right; }
+.post-body figure { margin: 2em 0; }
+.post-body figure img { width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.08); background: #1b1a19; }
+.post-body figcaption { margin-top: 10px; font-size: 13px; line-height: 1.4; color: #8e8a84; text-align: center; }
+.post-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 2em 0; }
+.post-pair figure { margin: 0; }
+.post-pair figure img { aspect-ratio: 3 / 4; object-fit: cover; }
+@media (max-width: 560px) { .post-pair { grid-template-columns: 1fr; } }

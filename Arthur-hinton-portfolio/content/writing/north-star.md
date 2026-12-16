@@ -8,6 +8,8 @@ description: Why a North Star gives you clarity when life pulls you toward comfo
 
 The idea of a North Star has been used for centuries, [with its roots in navigation, when sailors relied on the stars to find their way](https://www.britannica.com/science/polestar). Today, the concept is more commonly applied to individuals as a guiding light: a sense of direction or purpose in life.
 
+![Polaris, the North Star, in the night sky](/writing/north-star/1.jpg)
+
 North Stars are used in many contexts, from personal lives and relationships to business. They give these groups clarity in decision making, and a goal to head towards in a specific direction.
 
 When thinking about this I like to imagine a life raft in the ocean: you can paddle anywhere. Without knowing what lies ahead, many people hesitate, afraid of choosing the wrong path. This fear leads to paralysis, as if choosing one North Star means being bound to it forever.

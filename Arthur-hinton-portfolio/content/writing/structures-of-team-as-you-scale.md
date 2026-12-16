@@ -44,6 +44,8 @@ Ultimately it is clear that as an organisation grows and scales, there is higher
 
 As teams scale, we need clearer guidelines on team structures. At these times we must make strategic decisions rather than spontaneous ones, because structural decisions affect the foundations and can have long-term effects on how the organisation functions. There are two core metrics to use when analysing how companies grow and the problems they may face: *size of organisation* and *age of organisation* ([Greiner: Evolution and revolution as organisations grow](https://naturalsciences.ucmerced.edu/sites/g/files/ufvvjh1296/f/page/documents/evolution_and_revolution_as_organizations_grow.pdf)).
 
+![Greiner's curve of evolution and revolution as organisations grow by age and size](/writing/structures-of-team-as-you-scale/1.jpg "Greiner: evolution and revolution as organisations grow")
+
 Below are the common things which break at different team sizes.
 
 ### 1–9 people (very small)
@@ -96,6 +98,8 @@ Below are the common things which break at different team sizes.
 - Coordination overhead explodes: meetings, alignment, committees.
 - Politics creep in; “empire building” emerges.
 
+![Chart: the main problems at different team sizes](/writing/structures-of-team-as-you-scale/2.png)
+
 But this is a generalisation. Most of these issues tend to be relatively surface level, and are often not the root problem.
 
 ---
@@ -109,6 +113,8 @@ Greiner (1998) highlights that organisations evolve through distinct phases, eac
 - **Phase 3: Delegation.** Lower-level managers gain autonomy, enabling faster decisions and expansion. However, independence soon creates silos, leading to a *crisis of control*. Senior leaders struggle to regain oversight as teams drift in different directions.
 - **Phase 4: Coordination.** Decentralised teams are treated as investments and held accountable through tighter systems of planning and control. This builds ownership but also fuels bureaucracy. The *red-tape crisis* emerges, stifling innovation and creating frustration across the organisation.
 - **Phase 5: Collaboration.** To overcome bureaucracy, the organisation shifts towards flexibility and teamwork. Collaboration, reflection and cross-functional approaches dominate (e.g. flexible work weeks, management working on the front lines). While effective, this phase is not permanent and eventually gives way to new challenges.
+
+![Greiner's five phases of growth and the crisis that ends each one](/writing/structures-of-team-as-you-scale/3.png)
 
 Being aware of these problems, the purpose of a structure is to mitigate them and reduce the impact they have on the organisation. The next question is which structure makes sense for your organisation, because there are so many options.
 
@@ -186,6 +192,8 @@ The primary way to solve many of these problems is the right team structure. Wha
 
 ---
 
+![Summary of eleven organisational structures and the team sizes each suits](/writing/structures-of-team-as-you-scale/4.png)
+
 ## What is the ideal structure?
 
 Organisational structuring is often undervalued because it is not seen as the most exciting part of running a company. Research on this topic is mixed, with some studies showing that small, flat teams achieve higher creativity and speed, while others find that larger, more traditional structures provide greater stability and long-term performance.
@@ -200,5 +208,7 @@ One structure that is less often discussed in the literature, but is used succes
 This dual approach can help a company balance operational strength with innovation. It creates space for creative work while ensuring the core business remains stable. Although it is not widely covered in academic research, it has quietly proven effective in organisations that need to maintain both structure and adaptability as they grow.
 
 However, this model should not be seen as a rule to follow, but as one possible framework. Every organisation must design its own system that suits its culture, goals and maturity. The key is to build structures that evolve over time, supporting clarity, ownership and collaboration as the business changes.
+
+![Diagram: a traditional business-as-usual core (BAUP) surrounded by small groups of innovators (GOI)](/writing/structures-of-team-as-you-scale/5.jpg)
 
 Ultimately, the best structure is the one that allows your team to communicate clearly, move quickly and sustain growth in a way that fits your unique mission and stage of development.

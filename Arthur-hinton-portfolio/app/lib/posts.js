@@ -67,6 +67,9 @@ function inline(text) {
   return s;
 }
 
+// ![alt](/path "caption") on a line of its own; only local paths are allowed
+const IMG = /^!\[([^\]]*)\]\((\/[^\s)"]+)(?:\s+"([^"]*)")?\)\s*$/;
+
 function blocks(md) {
   const lines = md.replace(/\r/g, "").split("\n");
   const out = [];
@@ -86,6 +89,15 @@ function blocks(md) {
       if (level === 2) toc.push({ id, text: html.replace(/<[^>]+>/g, "") });
       out.push(`<h${level} id="${id}">${html}</h${level}>`);
       i++;
+    } else if (IMG.test(line)) {
+      // one or more image lines in a row: one figure, or a side-by-side pair
+      const figs = [];
+      while (i < lines.length && IMG.test(lines[i])) figs.push(lines[i++].match(IMG));
+      const one = ([, alt, src, cap]) =>
+        `<figure><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" />${
+          cap ? `<figcaption>${esc(cap)}</figcaption>` : ""
+        }</figure>`;
+      out.push(figs.length > 1 ? `<div class="post-pair">${figs.map(one).join("")}</div>` : one(figs[0]));
     } else if (/^---+$/.test(line.trim())) {
       out.push("<hr />");
       i++;
@@ -105,7 +117,7 @@ function blocks(md) {
       out.push(`<${tag}>${items.map((t) => `<li>${inline(t)}</li>`).join("")}</${tag}>`);
     } else {
       const para = [];
-      while (i < lines.length && lines[i].trim() && !/^(#{2,4}\s|>|---+$|\s*[-*]\s|\s*\d+\.\s)/.test(lines[i])) {
+      while (i < lines.length && lines[i].trim() && !/^(#{2,4}\s|>|---+$|\s*[-*]\s|\s*\d+\.\s|!\[)/.test(lines[i])) {
         para.push(lines[i++]);
       }
       // a single newline inside a paragraph is a line break (the essays use it for label lines)

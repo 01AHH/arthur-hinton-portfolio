@@ -18,6 +18,8 @@ And the uncomfortable part? This isn’t a character flaw in your team. It’s a
 
 Two people sit on the same team, on the same hourly rate. One finishes a task in three hours. The other takes six. Both get paid the same.
 
+![Illustration: two workers on the same hourly rate, one finishing in three hours and one in six](/writing/broken-incentive-problem/1.jpg)
+
 The fast worker learns—consciously or not—that speed has no upside. Worse, it has a downside: the reward for finishing early is more work. The best performers get loaded up, while slower ones coast at the same rate.
 
 Over time, the fast worker either:
@@ -63,6 +65,8 @@ And the incentive structure—never designed to carry the load on its own—is n
 > The key diagnostic question: **Is my team performing because they want to, or because the structure rewards it?**
 
 If the answer is “because they want to,” that’s great. But it also means you’re relying on something fragile.
+
+![Illustration: a high-performing team held up by intrinsic motivation, with the incentive structure underneath untested](/writing/broken-incentive-problem/2.png)
 
 ---
 
