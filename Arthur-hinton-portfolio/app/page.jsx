@@ -345,8 +345,7 @@ export default async function Home() {
               </a>
             </div>
             <p className="lvl-story-text">
-              Archer and I launched A Piece of Cake in February 2026: a business we built from scratch in 28 days and put
-              back out into the world.
+              Archer and I launched A Piece of Cake in February 2026: a business we built from scratch in 28 days.
             </p>
           </div>
         </div>
